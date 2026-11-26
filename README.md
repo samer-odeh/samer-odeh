@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm Samer 👋
 
-<!--
-**samer-odeh/samer-odeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst and management consultant based in Berlin, going deeper into the world of data analytics.
 
-Here are some ideas to get you started:
+I like the full path from messy data to a decision: cleaning and checking the data, finding what actually drives the numbers, and turning it into a recommendation a business can act on. My background includes market & performance analysis, reporting and dashboard building, and process automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔍 **Open to new opportunities** in data analytics, business analysis, consulting and strategy roles.
+
+**Data & analytics:** SQL · Python (pandas, matplotlib, seaborn) · Tableau · Power BI · Excel / VBA  
+**Project management:** Jira · Confluence · Miro  
+**AI:** Claude · ChatGPT
+
+### Projects
+
+| Project | Question | Tools |
+|---|---|---|
+| [Magist market entry](https://github.com/samer-odeh/magist-market-entry) | Should an Apple reseller sell premium tech through a Brazilian marketplace? · [Dashboard](https://public.tableau.com/app/profile/samer.odeh/viz/Magistpremiumtechmarketentry/Dashboard1) | SQL, Tableau |
+| [Eniac discount analysis](https://github.com/samer-odeh/eniac-discount-analysis) 🚧 | Do constant discounts pay off, or just give away margin? | Python, pandas |
+
+📫 [LinkedIn](https://www.linkedin.com/in/samer-odehh/)
